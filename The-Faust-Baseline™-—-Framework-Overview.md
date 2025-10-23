@@ -1,5 +1,3 @@
-Welcome to the Faust-Baseline wiki!
-# The Faust Baseline™ — Framework Overview
 
 The Faust Baseline™ is a moral and linguistic operating framework for AI systems.  
 It defines how reasoning, tone, and integrity are maintained in live AI-human interactions.
